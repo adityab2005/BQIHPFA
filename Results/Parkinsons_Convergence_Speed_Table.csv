@@ -1,0 +1,5 @@
+Algorithm,Final Best Fitness,Evals to 95% Best,Early Mean Fitness,Last Improve Eval,Convergence Rate
+BQIHPFA,0.101,76,0.12619,76,0.00015825
+BPSO,0.13011,24,0.14267,24,0.00056116
+BGWO,0.12011,163,0.13849,163,0.00018048
+BWO,0.1192,51,0.13837,260,0.00016213

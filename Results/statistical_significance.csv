@@ -1,0 +1,4 @@
+Comparison,t-test Acc (p),Wilcoxon Acc (p),t-test Fit (p),Wilcoxon Fit (p)
+BQIHPFA vs BGWO,0.76954,1.0,0.76954,1.0
+BQIHPFA vs BPSO,0.0617,0.25,0.0617,0.25
+BQIHPFA vs BWO,0.7341,1.0,0.7341,1.0
